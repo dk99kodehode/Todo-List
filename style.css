@@ -1,0 +1,80 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(247, 206, 116, 0.79);
+  flex-direction: column;
+}
+
+h1 {
+  font-size: 48px;
+  margin: 0 auto;
+  padding-left: 23%;
+  text-decoration: wavy;
+  padding-bottom: 2%;
+}
+
+header {
+  padding-top: 2%;
+}
+
+.task-container {
+  display: flex;
+  margin-left: -12%;
+  position: relative;
+  padding-top: 2%;
+  flex-direction: row;
+  gap: 5px;
+}
+
+#task-input {
+  width: 200px;
+  height: 20px;
+  border-radius: 12px;
+  margin-bottom: 5%;
+}
+
+.user-input {
+  border: none;
+}
+
+/* ------ BUTTONS -----*/
+.edit-btn,
+.delete-button {
+  border-radius: 8px;
+  border: 1px solid black;
+  gap: 400px;
+  display: flex;
+}
+
+.submit-btn {
+  border-radius: 12px;
+  justify-content: center;
+  padding: 6px;
+}
+
+.submit-btn:hover {
+  cursor: pointer;
+  background-color: rgb(158, 152, 152);
+  color: white;
+}
+
+.edit-btn {
+  background-color: rgb(7, 44, 65);
+  color: whitesmoke;
+}
+
+.edit-btn:hover {
+  background-color: rgb(28, 114, 117);
+  cursor: pointer;
+}
+
+.delete-button {
+  background-color: rgb(241, 2, 2);
+  color: whitesmoke;
+}
+
+.delete-button:hover {
+  background-color: rgb(183, 40, 40);
+  cursor: pointer;
+}

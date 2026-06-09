@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Todo list</title>
+  <script src="script.js" defer></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Todo list</h1>
+    <form id="task-form">
+      <label for="task-input">Todo Task:</label>
+      <input
+         id="task-input"
+         name="task-input"
+         type="text"
+         placeholder="Buy egg..."
+      >
+      <button type="submit" class="submit-btn">Legg til i liste</button>
+    </form>
+    <div>
+        <label for="">Show completed tasks</label>
+        <input type="checkbox" name="show-completed" id="show-completed">
+    </div>
+  </header>
+  <main id="list-container"></main>
+</body>
+</html>
